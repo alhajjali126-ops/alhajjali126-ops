@@ -23,5 +23,5 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alhajjali126-ops&show_icons=true&title_color=F59E0B&icon_color=9B1B30&text_color=c9d1d9&bg_color=0d1117&hide_border=true" alt="GitHub Stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alhajjali126-ops&theme=github_dark" alt="GitHub Stats">
 </p>
