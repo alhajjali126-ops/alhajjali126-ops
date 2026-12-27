@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I’m Ali Alhajj 👋</h1>
-<h3 align="center">Software Engineering Student &amp; Full-Stack Developer</h3>
+<h3 align="center">Junior Full-Stack &amp; Backend Developer (C# / ASP.NET Core, PHP / Laravel, SQL Server) | Open to Remote &amp; On-site Roles</h3>
 
 <p align="center">I build clean, maintainable applications with solid back-end architecture and modern, user-friendly interfaces.</p>
 
@@ -14,12 +14,22 @@
   <img src="https://img.shields.io/badge/Modern_UI%2FUX-F59E0B?style=for-the-badge&logo=figma&logoColor=white" alt="Modern UI/UX">
 </p>
 
-## 🎯 What I Focus On
+## 🚀 Featured Projects
 
-- Clean Architecture and well-structured REST APIs
-- Efficient database design and query performance
-- Responsive, accessible, mobile-first interfaces
+### [Smart Clinic System](https://github.com/alhajjali126-ops/smart-clinic-system) (team project)
+ASP.NET Core Web API and SQL Server clinic platform: layered architecture, JWT authentication, SignalR notifications, appointments, queueing and audit logs.
 
+### [Equipment Lending System](https://github.com/alhajjali126-ops/equipment-lending-system) (team project)
+C# Windows Forms app for university lab loans: registration, lending, returns, validation and overdue tracking.
+
+### Python AI Automation Tools (private repository)
+Telegram assistant with LLM API integration, web search, image analysis, voice replies and PDF generation. Demo available on request.
+
+## 💡 Core Competencies
+RESTful APIs · Clean Architecture · Database Optimization & Indexing · AI API Integration · Git/GitHub
+
+## 📫 Contact
+[alhajjali126@gmail.com](mailto:alhajjali126@gmail.com)
 ## 📊 GitHub Stats
 
 <p align="center">
