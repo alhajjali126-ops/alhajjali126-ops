@@ -1,9 +1,9 @@
-<h1 align="center">Hi, I’m Ali Alhajj 👋</h1>
+<h1 align="center">Hi, I&rsquo;m Ali Alhajj :wave:</h1>
 <h3 align="center">Junior Full-Stack &amp; Backend Developer (C# / ASP.NET Core, PHP / Laravel, SQL Server) | Open to Remote &amp; On-site Roles</h3>
 
 <p align="center">I build clean, maintainable applications with solid back-end architecture and modern, user-friendly interfaces.</p>
 
-## 🛠️ Tech Stack
+## :hammer_and_wrench: Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-9B1B30?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Modern_UI%2FUX-F59E0B?style=for-the-badge&logo=figma&logoColor=white" alt="Modern UI/UX">
 </p>
 
-## 🚀 Featured Projects
+## :rocket: Featured Projects
 
 ### [Smart Clinic System](https://github.com/alhajjali126-ops/smart-clinic-system) (team project)
 ASP.NET Core Web API and SQL Server clinic platform: layered architecture, JWT authentication, SignalR notifications, appointments, queueing and audit logs.
@@ -25,12 +25,13 @@ C# Windows Forms app for university lab loans: registration, lending, returns, v
 ### Python AI Automation Tools (private repository)
 Telegram assistant with LLM API integration, web search, image analysis, voice replies and PDF generation. Demo available on request.
 
-## 💡 Core Competencies
-RESTful APIs · Clean Architecture · Database Optimization & Indexing · AI API Integration · Git/GitHub
+## :bulb: Core Competencies
+RESTful APIs &middot; Clean Architecture &middot; Database Optimization &amp; Indexing &middot; AI API Integration &middot; Git/GitHub
 
-## 📫 Contact
+## :mailbox: Contact
 [alhajjali126@gmail.com](mailto:alhajjali126@gmail.com)
-## 📊 GitHub Stats
+
+## :bar_chart: GitHub Stats
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alhajjali126-ops&theme=github_dark" alt="GitHub Stats">
